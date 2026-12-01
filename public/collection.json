@@ -2,11 +2,11 @@
   "schema_version": 1,
   "source": "Discogs collection",
   "username": "wookie61",
-  "generated_at": "2026-11-29T21:43:54.344Z",
+  "generated_at": "2026-12-01T04:40:24.690Z",
   "verification": {
     "complete": true,
-    "reported_items": 275,
-    "fetched_items": 275,
+    "reported_items": 276,
+    "fetched_items": 276,
     "fetched_pages": 3,
     "per_page": 100
   },
@@ -8622,6 +8622,44 @@
         {
           "name": "Sumerian Records",
           "catalog_number": "SUM3689"
+        }
+      ]
+    },
+    {
+      "instance_id": 2209928871,
+      "release_id": 39151086,
+      "folder_id": 1,
+      "artist": "Poppy (38)",
+      "title": "Empty Hands",
+      "year": 2026,
+      "genres": [
+        "Rock",
+        "Pop"
+      ],
+      "styles": [
+        "Metalcore",
+        "Alternative Metal",
+        "Alt-Pop"
+      ],
+      "formats": [
+        {
+          "name": "Vinyl",
+          "quantity": 1,
+          "descriptions": [
+            "LP",
+            "Album",
+            "Record Store Day",
+            "Numbered",
+            "Reissue",
+            "Repress",
+            "Stereo"
+          ]
+        }
+      ],
+      "labels": [
+        {
+          "name": "Sumerian Records",
+          "catalog_number": "SUM3902"
         }
       ]
     },
