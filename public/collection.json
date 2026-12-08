@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "Discogs collection",
   "username": "wookie61",
-  "generated_at": "2026-12-06T21:49:25.997Z",
+  "generated_at": "2026-12-08T03:29:39.397Z",
   "verification": {
     "complete": true,
     "reported_items": 276,
@@ -8061,6 +8061,7 @@
           "descriptions": [
             "LP",
             "Album",
+            "Repress",
             "Stereo"
           ]
         }
